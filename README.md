@@ -1,23 +1,16 @@
-# node-angular-transporte
+# node-angular-transporte (arquivado)
 
-> Exercício do curso de JavaScript (Node.js + AngularJS). Projeto antigo, arquivado — não é
-> mantido nem usado em produção.
+> Exercício de um curso de JavaScript. Projeto antigo, sem manutenção e não usado em produção. As dependências estão desatualizadas: não publique.
 
-CRUD de um sistema simples de gestão de transporte/logística: empresas, motoristas, veículos,
-rotas, produtos e transportes.
+CRUD de gestão de transporte: empresas, motoristas, veículos, rotas, produtos e transportes.
 
-## Stack
+**Stack:** Node.js, Express 4, MongoDB (Mongoose) e AngularJS 1.x.
 
-- Backend: Node.js + Express 4 + MongoDB (Mongoose)
-- Frontend: AngularJS (1.x)
+## Rodar
 
-## Rodando localmente
-
-Requer um MongoDB rodando em `mongodb://localhost/projeto`.
+Com MongoDB em `mongodb://localhost/projeto`:
 
 ```bash
 npm install
-node server.js
+node server.js     # http://localhost:8080
 ```
-
-Sobe em `http://localhost:8080`.
